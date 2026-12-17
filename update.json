@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.4.8",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.8-50/AVBox_1.4.8_fongmi_idj1_arm64-v8a.apk",
-  "size": 55203403,
-  "sha256": "d7f9baf91b453e2a77c33cc69d4a1c1dd380ca06f485e124b9d7a6944b9510c0",
-  "notes": "1.4.8：修正 push/搜索/换源诊断日志前缀（上一版这些 echo 日志没进日志文件）；push:// 防呆、快速换源同 1.4.7。"
+  "versionCode": 51,
+  "versionName": "1.4.9",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.9-51/AVBox_1.4.9_fongmi_idj1_arm64-v8a.apk",
+  "size": 55204803,
+  "sha256": "9fd5316c5fb63602849f0371c0cb647cb1d8b770e7c789da027706a82fb857ee",
+  "notes": "1.4.9：自动换源标题匹配放宽（以他人之名 ↔ 以他之名、标点/空格/近似标题均可匹配），修复换源 candidates=0；修复 Python 爬虫 searchContent 缺 pg 参数报错。"
 }
