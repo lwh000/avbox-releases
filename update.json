@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.4.10",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.10-52/AVBox_1.4.10_fongmi_idj1_arm64-v8a.apk",
-  "size": 55205223,
-  "sha256": "3c93df62f46193c3df6a64351a23d430993d2da50f2eba6527892328a560d8ea",
-  "notes": "1.4.10：修复自动换源搜索结果收错通道（searchCaller 与 sourceViewModel 不是同一个实例导致 onSearchResult 永不触发、candidates 恒为 0）；换源搜索超时 10s、并发 12；开始换源立即 toast「正在搜索其他片源…」。"
+  "versionCode": 53,
+  "versionName": "1.4.11",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.11-53/AVBox_1.4.11_fongmi_idj1_arm64-v8a.apk",
+  "size": 55206771,
+  "sha256": "70aed0842b035fa6e71adf72fd83e98d18ea267b5b847c63069479bc494aafab",
+  "notes": "1.4.11：自动换源切到候选源、详情落地后主动重新起播（原来换源成功但播放器停在「正在获取播放信息」不动）；候选线路耗尽后的失败判定改为 5s 静默窗口，不再提前收尾丢掉晚到的搜索结果。"
 }
