@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.4.14",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.14-56/AVBox_1.4.14_fongmi_idj1_arm64-v8a.apk",
-  "size": 55213243,
-  "sha256": "deca7ab842ebf3dc6a2a7912082a22d94c1ce4da21aabe6f85fdc45e4840e125",
-  "notes": "1.4.14：同一源的 spider 调用按 sourceKey 串行（首页并发拉多个分类会把 csp_Config 这类非线程安全爬虫调坏，之后连 home 都返回空）；修正 csp-kind 日志前缀为 echo--jar-csp-kind（之前不在日志白名单看不到）；补 echo--jar-spider / echo--jar-empty / echo--jar-throw / echo--jar-init-shape 诊断日志。"
+  "versionCode": 57,
+  "versionName": "1.4.15",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.15-57/AVBox_1.4.15_fongmi_idj1_arm64-v8a.apk",
+  "size": 55214483,
+  "sha256": "18b3b151a3c35183d8c2cf661ee3b89cff3bacb25f960d94638783344efc2c89",
+  "notes": "1.4.15：配置中心变 SpiderNull（首页加载失败）的修复与诊断——配置刷新回滚后补重新加载 jar；getCSP 碰到 SpiderNull 兜底重载主 jar（15s 节流）；jar 加载/下载失败日志改成白名单前缀（echo--jar-request-failed / loader-false / retry / download-ok 等）；补 echo--jar-not-loaded / stale-gen / reload-after-null / reload-ok|fail 日志。"
 }
