@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "1.4.7",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.7-49/AVBox_1.4.7_fongmi_idj1_arm64-v8a.apk",
-  "size": 55203375,
-  "sha256": "57135a3f354a5bf8d8f1db0c60eb3e268a2d007ab1505ccc97d0039414c73506",
-  "notes": "1.4.7：push:// 未解析条目不再丢给播放器（提示并自动换源）；PushDetailResolver/search-spider/换源结果加 echo 日志；换源无结果时提示失败。"
+  "versionCode": 50,
+  "versionName": "1.4.8",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.8-50/AVBox_1.4.8_fongmi_idj1_arm64-v8a.apk",
+  "size": 55203403,
+  "sha256": "d7f9baf91b453e2a77c33cc69d4a1c1dd380ca06f485e124b9d7a6944b9510c0",
+  "notes": "1.4.8：修正 push/搜索/换源诊断日志前缀（上一版这些 echo 日志没进日志文件）；push:// 防呆、快速换源同 1.4.7。"
 }
