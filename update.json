@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "1.4.16",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.16-58/AVBox_1.4.16_fongmi_idj1_arm64-v8a.apk",
-  "size": 55215971,
-  "sha256": "5f72844910d871d1177b61b6c86c20d086b1f86ad802620b3397808d6638a836",
-  "notes": "1.4.16：根因是 BootGuard 15:32 因一次启动崩溃把订阅 spider.jar 自动停用（disable looping jar），之后每次启动都 skip disabled jar → jar loaders 为空 → 配置中心等 jar 爬虫全是 SpiderNull。本版：装新版本自动清旧停用记录；getCSP 碰到 SpiderNull 且 jar 被停用时先按路径重新启用再重载（echo--jar-reenable）。"
+  "versionCode": 59,
+  "versionName": "1.4.17",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.17-59/AVBox_1.4.17_fongmi_idj1_arm64-v8a.apk",
+  "size": 55218791,
+  "sha256": "6d4680927b8dbacc0434e82e6ef691c58ab9a0ff5226a9f6aa1ccccd52509e3a",
+  "notes": "1.4.17：日志记录页加「清空」按钮（AppLog.clearFileLog 走写线程删 preload_debug.log 及 .1 备份）；其余同 1.4.16（BootGuard 自动停用修复/同源 serial/诊断日志）。"
 }
