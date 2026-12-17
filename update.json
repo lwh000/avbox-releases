@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "1.4.4",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.4-46/AVBox_1.4.4_fongmi_idj1_arm64-v8a.apk",
-  "size": 55202839,
-  "sha256": "9bc0e8013417b4d30c153315babaa0f99557669c596c8162df6f93f6d5e2f52e",
-  "notes": "1.4.4：更新版本号改为语义化版本（1.4.4/1.4.5…），检查更新改为优先按 versionName 比较；其余同 1.4.3：漫画/小说 tab、书架、插件分类、过滤音乐、插件设置、登录页/硬解换源修复。"
+  "versionCode": 47,
+  "versionName": "1.4.5",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.5-47/AVBox_1.4.5_fongmi_idj1_arm64-v8a.apk",
+  "size": 55203871,
+  "sha256": "e0bd381525334ece28025fc09c42c1b374177ffa7d3943a5bfac15e495d16067",
+  "notes": "1.4.5：硬解失败切软解后若 25s 仍无真实播放（无画面/无进度）强制自动换下一线路（解码回退看门狗）；其余同 1.4.4。"
 }
