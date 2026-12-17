@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "1.4.28",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.28-70/AiLaYingShi_1.4.28_fongmi_idj1_arm64-v8a.apk",
-  "size": 55478411,
-  "sha256": "06279d8f0416f869d669d5fb48a6f07a31271babbba27d17d66601cb7fe59dae",
-  "notes": "1.4.28：修复「显示成人片源」开关对漫画/小说插件不生效——关闭时 adult=true 的漫画/小说插件不再出现在「漫画/小说」标签页和书架中，切换开关后立即刷新；开关说明同步更新。"
+  "versionCode": 71,
+  "versionName": "1.4.29",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.29-71/AiLaYingShi_1.4.29_fongmi_idj1_arm64-v8a.apk",
+  "size": 56158254,
+  "sha256": "c0bd94f85eee00c22dcfada938fd191597d70366cb4c44b95db0870a53a17c59",
+  "notes": "1.4.29：插件管理页按 i短剧 风格重做——已启用/可更新/订阅源统计卡、频道工作台与订阅分段、搜索与筛选（全部/已启用/需登录/18+）、分类折叠与全停/全开、批量模式（启用/停用/导出/删除）、深色界面。新增插件导出：单插件导出 .idjplugin，批量导出 zip（可整包回导）。"
 }
