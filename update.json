@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.4.9",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.9-51/AVBox_1.4.9_fongmi_idj1_arm64-v8a.apk",
-  "size": 55204803,
-  "sha256": "9fd5316c5fb63602849f0371c0cb647cb1d8b770e7c789da027706a82fb857ee",
-  "notes": "1.4.9：自动换源标题匹配放宽（以他人之名 ↔ 以他之名、标点/空格/近似标题均可匹配），修复换源 candidates=0；修复 Python 爬虫 searchContent 缺 pg 参数报错。"
+  "versionCode": 52,
+  "versionName": "1.4.10",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.10-52/AVBox_1.4.10_fongmi_idj1_arm64-v8a.apk",
+  "size": 55205223,
+  "sha256": "3c93df62f46193c3df6a64351a23d430993d2da50f2eba6527892328a560d8ea",
+  "notes": "1.4.10：修复自动换源搜索结果收错通道（searchCaller 与 sourceViewModel 不是同一个实例导致 onSearchResult 永不触发、candidates 恒为 0）；换源搜索超时 10s、并发 12；开始换源立即 toast「正在搜索其他片源…」。"
 }
