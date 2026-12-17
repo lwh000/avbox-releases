@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "1.4.22",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.22-64/AVBox_1.4.22_fongmi_idj1_arm64-v8a.apk",
-  "size": 55318255,
-  "sha256": "e83b1855bd155e8940d953e6680c866e5a74383c3ef9e6ea202a2cce7820ad28",
-  "notes": "1.4.22：① 小说阅读改翻页：TextMeasurer 按当前字号/行距/屏宽高实测行高切页（不是固定字数），左右 30% 点击区域或底部「上一页/下一页」翻页，页尾自动进下一章/章首进上一章，底部显示「x / y 页」与「第 a / b 章」；进度按页保存（续读回到上次那一页），改字号/行距/主题/旋转后会重新分页；章内插图单独放最后一页。② 插件登录页（漫画乌托邦 https://mantuobang.com/login）：该页 <head> 同步加载第三方 telegram-web-app.js 且根组件 g3() 直接读 window.Telegram.WebApp（未包判空），该脚本在卓易通网络下加载慢/失败或卡解析 → 白屏 loader 卡死或直接报错；现在 shouldInterceptRequest 把 telegram-web-app.js 换成内置空壳 Telegram.WebApp 存根（initData 为空→走普通账号登录）；另加 onReceivedHttpError 日志；「完成」按钮除导入 Cookie 外还会读 WebView localStorage 里的 JWT （D_TOKEN_VAL）写进插件设置的 token/secret 设置项（漫画乌托邦插件登录优先级：Cookie → 内置/设置令牌）。③ 日志里的 echo-home-backdrop pic= 是 Wexconfig 卡片长图 URL 的末尾 24 字符（带 UA/base64 的 query），非异常。"
+  "versionCode": 65,
+  "versionName": "1.4.23",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.23-65/AVBox_1.4.23_fongmi_idj1_arm64-v8a.apk",
+  "size": 55372615,
+  "sha256": "19e18a4ba04b522f1eaf6117d8c7658c6d74a4b6cb69dd2a005ee38272d0a410",
+  "notes": "1.4.23：① 小说阅读改水平翻页：HorizontalPager 左右滑动（纯平移动画）+ 左右 32% 点按翻页；页尾/章首衔接上下章；底部「x / y 页 + 第 a / b 章」；按页保存进度，从书架/继续阅读回到上次那页；字号/行距/主题改变重新分页。② 「漫画 / 小说」tab 重做书城：已装插件 chips 切换、圆角搜索框（搜索/清除）、分类 chips、3 列封面网格（封面走 Idj1Cover：带浏览器 UA + 插件 coverHeaders，如 mangadex；remarks 角标）、上拉/按钮加载更多、骨架屏/空态/错误重试；书架 3 列带封面（右上 x 移出、读到：章节）；封面修复：解析 coverHeaders 并随书架持久化、协议相对 // 封面补 https:。③ 登录页：WebChromeClient 接 onJsAlert/onJsConfirm/onJsPrompt（WebView 默认不弹 JS 弹窗，登录失败提示看不到）；shouldInterceptRequest 记录 /api/ 请求；onPageFinished 加 DOM 探针 console 日志 avbox-probe（root/app/lg/age/text）；「完成」里 localStorage 深度扫 JWT 写入插件 token 设置。④ 帧率可调：「我的 → 偏好设置 → 屏幕刷新率」跟随系统/60/90/120Hz，BaseActivity.onResume 用 preferredDisplayModeId + decorView.setRequestedFrameRate 应用，日志 echo-boot display-fps。⑤ 日志页打开/刷新时先打一条 echo-storage-state（tag=log-viewer），读取上限提到 4000 行/2MB，解决启动那条 echo-storage-state 被挤出尾部看不到的问题。"
 }
