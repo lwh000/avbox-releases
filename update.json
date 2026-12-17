@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "1.4.18",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.18-60/AVBox_1.4.18_fongmi_idj1_arm64-v8a.apk",
-  "size": 55219719,
-  "sha256": "9be970fb332a58ea05b8a4aa138c757c0132c71ec7709f42cfe1de85b90cd0f1",
-  "notes": "1.4.18：修配置中心。解包 spider.jar 确认 csp_Config 的 Init.context() 为 null（未初始化 jar 的 Init 单例）→ categoryContent 里 k.d() NPE 返回空（综合配置/夸克等加载失败）；action「设置哔哩Cookie」→ G.q() 静态初始化 Init.context().getSystemService(\"wifi\") NPE → ExceptionInInitializerError 未捕获闪退。本版 JarLoader 反射给 Init 单例的 Application 字段绑上 app context，并调它的 saveConfig() 生成默认 files/Pizazz/config.json；另把未捕获异常栈写入日志（echo-boot-guard: crash / crash-stack）。"
+  "versionCode": 61,
+  "versionName": "1.4.19",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.19-61/AVBox_1.4.19_fongmi_idj1_arm64-v8a.apk",
+  "size": 55220775,
+  "sha256": "e0f90b3bfe5eb9df5b429bf4959563847fd151644bcd1cd0a1fec3ab24002e37",
+  "notes": "1.4.19：修配置中心读不到 TVBox 文件夹里的配置。解包 spider.jar 确认 csp_Config 的 cookie/token （quark_cookie.txt、uc_cookie.txt、uc_token.txt、uc_machine_code.txt、bili_cookie.txt、cloud189.txt、cloud123.txt、baidu.txt、xunlei.txt、guangya.txt、189_cookie.txt、.aliyun 等）由爬虫直接读写 /sdcard/TVBox/（k.b()），综合配置在 App 私有 files/Pizazz/config.json（k.d()）。Android 11+ 没有「所有文件访问」(MANAGE_EXTERNAL_STORAGE) 时读 /sdcard/TVBox 非媒体文件全被 catch 吞成空 → 配置中心全部显示未登录；旧版 MainActivity 只在 Android 10 以下申请存储权限。本版：启动时未授权就申请所有文件访问权限（Android 11+ 跳系统「所有文件访问权限」页）；爬虫调 Init.checkPermission() 申请 legacy 存储权限时（SpiderStorageNotice）改申请所有文件访问权限，授权回来提示重进配置中心。"
 }
