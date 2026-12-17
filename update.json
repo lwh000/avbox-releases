@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "1.4.17",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.17-59/AVBox_1.4.17_fongmi_idj1_arm64-v8a.apk",
-  "size": 55218791,
-  "sha256": "6d4680927b8dbacc0434e82e6ef691c58ab9a0ff5226a9f6aa1ccccd52509e3a",
-  "notes": "1.4.17：日志记录页加「清空」按钮（AppLog.clearFileLog 走写线程删 preload_debug.log 及 .1 备份）；其余同 1.4.16（BootGuard 自动停用修复/同源 serial/诊断日志）。"
+  "versionCode": 60,
+  "versionName": "1.4.18",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.18-60/AVBox_1.4.18_fongmi_idj1_arm64-v8a.apk",
+  "size": 55219719,
+  "sha256": "9be970fb332a58ea05b8a4aa138c757c0132c71ec7709f42cfe1de85b90cd0f1",
+  "notes": "1.4.18：修配置中心。解包 spider.jar 确认 csp_Config 的 Init.context() 为 null（未初始化 jar 的 Init 单例）→ categoryContent 里 k.d() NPE 返回空（综合配置/夸克等加载失败）；action「设置哔哩Cookie」→ G.q() 静态初始化 Init.context().getSystemService(\"wifi\") NPE → ExceptionInInitializerError 未捕获闪退。本版 JarLoader 反射给 Init 单例的 Application 字段绑上 app context，并调它的 saveConfig() 生成默认 files/Pizazz/config.json；另把未捕获异常栈写入日志（echo-boot-guard: crash / crash-stack）。"
 }
