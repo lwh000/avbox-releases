@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "1.4.3",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.3-45/AVBox_1.4.3_fongmi_idj1_arm64-v8a.apk",
-  "size": 55202023,
-  "sha256": "82bbafff91f3197de5ffc931e78e88776d4a82d4e0072ed16520e392cb103eca",
-  "notes": "新增：底部「漫画/小说」tab（漫画/小说插件 + 书架）、插件分类、过滤音乐插件、检查更新、插件设置项；修复：登录页不弹窗、硬解失败切软解后不换源。"
+  "versionCode": 46,
+  "versionName": "1.4.4",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.4-46/AVBox_1.4.4_fongmi_idj1_arm64-v8a.apk",
+  "size": 55202839,
+  "sha256": "9bc0e8013417b4d30c153315babaa0f99557669c596c8162df6f93f6d5e2f52e",
+  "notes": "1.4.4：更新版本号改为语义化版本（1.4.4/1.4.5…），检查更新改为优先按 versionName 比较；其余同 1.4.3：漫画/小说 tab、书架、插件分类、过滤音乐、插件设置、登录页/硬解换源修复。"
 }
