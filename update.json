@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "1.4.25",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.25-67/AVBox_1.4.25_fongmi_idj1_arm64-v8a.apk",
-  "size": 55379863,
-  "sha256": "7e07afc58c42eb031886146a1899ce6ec2fa7d503e474e789cb76d70467ec118",
-  "notes": "1.4.25：偏好设置新增「显示帧率」开关（在屏幕刷新率下方）。开启后每个 Activity 右上角出现小悬浮条，显示 Choreographer 实测 FPS + 当前 display refreshRate（如 `118 fps · 120Hz`），用来验证 60/90/120Hz 是否真的生效；BaseActivity.onResume attach / onPause detach，开关存 display_prefs/show_fps。"
+  "versionCode": 68,
+  "versionName": "1.4.26",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.26-68/AVBox_1.4.26_fongmi_idj1_arm64-v8a.apk",
+  "size": 55381915,
+  "sha256": "ad04098f8902ed336889d3151f0c3c3c5c973b3ce8b7539eac9a11e1c187c33a",
+  "notes": "1.4.26：① 修漫画乌托邦登录页按钮被挡住：探针显示 row=[0,9,392,36]，站点 .lg-navbar absolute 白色 56px 盖在.g_lg_b 上方（卓易通 WebView 里 .g_lg_b 的 100vh 没撑起来，按钮跑到顶部被盖住）。本版 onPageFinished 注入 avbox-webview-fix 覆盖样式：navbar 改 sticky 占位、.App 白底 min-height 100vh、.g_lg_b 改为从 navbar 下方flex-start 排（min-height:calc(100vh - 56px)）；加全局点击日志 avbox-click；探针延迟 250ms 复测。② 帧率：DisplayRefreshHelper 记全部显示模式 echo-boot display-modes；display-fps 加当前 cur=modeId:modeRate:rate；API 35+ 调 Window.setFrameRateBoostOnTouchEnabled(true) + setFrameRatePowerSavingsBalanced(false)；onWindowFocusChanged 与悬浮条每秒检测当前刷新率低于目标-6 时每 2.5s 重新 preferredDisplayModeId 并记 echo-boot display-fps-reapply；悬浮条文字加目标值（如 `88 fps · 90Hz · 选120`）。"
 }
