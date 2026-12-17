@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "1.4.5",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.5-47/AVBox_1.4.5_fongmi_idj1_arm64-v8a.apk",
-  "size": 55203871,
-  "sha256": "e0bd381525334ece28025fc09c42c1b374177ffa7d3943a5bfac15e495d16067",
-  "notes": "1.4.5：硬解失败切软解后若 25s 仍无真实播放（无画面/无进度）强制自动换下一线路（解码回退看门狗）；其余同 1.4.4。"
+  "versionCode": 48,
+  "versionName": "1.4.6",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.6-48/AVBox_1.4.6_fongmi_idj1_arm64-v8a.apk",
+  "size": 55202403,
+  "sha256": "f16507c5f7403297e78a1c72d0631de59374be16ec6715d573ceeb98c00bb34e",
+  "notes": "1.4.6：移植 FongMi 式快速失败转移——播放报错/超时直接切下一线路、线路用尽立即自动换源，不再重放同 URL/等 20-45s 阶梯；硬解失败切软解后 6 秒无真实播放强制换线路。"
 }
