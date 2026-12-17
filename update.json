@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "1.4.30",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.30-72/AiLaYingShi_1.4.30_fongmi_idj1_arm64-v8a.apk",
-  "size": 56133516,
-  "sha256": "e9ec58ac40709f322e3cf99b69eefb1ef61645d914093cdb454289dba0902cc5",
-  "notes": "1.4.30：① 字幕翻译：播放器字幕面板新增「字幕翻译 / 简繁转换」，支持翻译为 简中/繁中/英文/日文/韩文（译文显示在原文下方，联网翻译、自动缓存、整份字幕后台预翻译；外挂字幕与内置字幕都生效）；② 简繁转换：字幕可选 原文/简体/繁体；小说阅读器设置新增「简繁转换」（正文、章节标题、目录、书签同步转换）。"
+  "versionCode": 73,
+  "versionName": "1.4.31",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.31-73/AiLaYingShi_1.4.31_fongmi_idj1_arm64-v8a.apk",
+  "size": 55647491,
+  "sha256": "a1e35ea20256c2de4817782ccdccadbd5f2573bf4934e383650b68a07d068783",
+  "notes": "1.4.31：字幕翻译按忘川 1.6.1 对齐——「我的 → 翻译服务-字幕」独立设置页（启用字幕翻译、双语显示（译文在上）、10 家服务：Google/Bilibili/MyMemory 免费免 Key，豆包/ChatGPT/Claude/Cloudflare/DeepL/DeepSeek/Gemini 自备 Key 与模型；显示当前使用服务，首次翻译 toast 提示服务名）；字幕面板改为 字幕原文/转简体/转繁体（✓ 选中），简繁与外挂/内置字幕即时生效；小说阅读器保留简繁转换。"
 }
