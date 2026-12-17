@@ -1,7 +1,7 @@
 {
   "versionCode": 69,
   "versionName": "1.4.27",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.27-69/%E7%88%B1%E8%BE%A3%E5%BD%B1%E8%A7%86_1.4.27_fongmi_idj1_arm64-v8a.apk",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.27-69/AiLaYingShi_1.4.27_fongmi_idj1_arm64-v8a.apk",
   "size": 55476211,
   "sha256": "c5d2ac8fc07f27605919a7bf8fa1d1218ba7fc6893ab02a8755d07e127cbbb52",
   "notes": "1.4.27：① 应用改名「爱辣影视」（桌面名称、投屏提示、存储路径提示、User-Agent）；移除漫画乌托邦登录页专用 CSS 注入与 DOM 探针。② 漫画模块：新增横向翻页/纵向滚动模式、沉浸阅读（点屏幕切换工具栏）、页码滑块跳转与进度条、详情页作者/状态/标签/可展开简介/继续阅读按钮、章节搜索与正倒序、目录搜索排序、搜索历史、滚动自动加载更多。③ 小说模块：新增段首缩进、亮度调节、沉浸阅读（点中间切换工具栏）、阅读进度条、详情页作者/状态/标签/可展开简介/继续阅读按钮、章节搜索与正倒序、目录搜索排序、搜索历史、自动加载更多。④ 书架：新增漫画/小说筛选、按阅读时间/收藏时间排序、封面阅读进度条与百分比；书城新增刷新按钮、搜索历史与搜索分页。"
