@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "1.4.24",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.24-66/AVBox_1.4.24_fongmi_idj1_arm64-v8a.apk",
-  "size": 55375375,
-  "sha256": "bd1d25e2bcf738ebcbee4e16da074332ed599f0c5005b70e8e058866b0231d52",
-  "notes": "1.4.24：① 短剧插件列表新增「需登录」分类（manifest.permissions.login=true 的插件，如漫画乌托邦）；filter chip 带数量。② 登录页：DOM 探针扩展 iw/ih/sw/sh/dpr/scale/row(按钮矩形) 用来确认是否被按桌面宽度排版；若 innerWidth>560（WebView 按 980px 桌面排版）自动关 useWideViewPort/loadWithOverviewMode 重载一次切手机排版；已有 JS alert/confirm/prompt 原生弹窗与 /api 请求日志保留。③ 说明：echo-storage-state 显示 AVBox 已有所有文件访问权限、/sdcard/TVBox 下 10 个 token 文件可读；wex 配置中心（csp_PanConfigGuard，加密 wexshinidie.guard 壳）未读取这些文件，后续需逆向壳或用 FongMi 侧日志对比。"
+  "versionCode": 67,
+  "versionName": "1.4.25",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.25-67/AVBox_1.4.25_fongmi_idj1_arm64-v8a.apk",
+  "size": 55379863,
+  "sha256": "7e07afc58c42eb031886146a1899ce6ec2fa7d503e474e789cb76d70467ec118",
+  "notes": "1.4.25：偏好设置新增「显示帧率」开关（在屏幕刷新率下方）。开启后每个 Activity 右上角出现小悬浮条，显示 Choreographer 实测 FPS + 当前 display refreshRate（如 `118 fps · 120Hz`），用来验证 60/90/120Hz 是否真的生效；BaseActivity.onResume attach / onPause detach，开关存 display_prefs/show_fps。"
 }
