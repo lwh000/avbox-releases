@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.4.13",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.13-55/AVBox_1.4.13_fongmi_idj1_arm64-v8a.apk",
-  "size": 55207951,
-  "sha256": "f23492797f0fba3852e3137a29dedd3cbce05dc971e0e5c240a0f47bd15b5aa4",
-  "notes": "1.4.13：给订阅 jar 的 com.github.catvod.spider.Init 静态 Context 补上值（之前为躲「加载失败」误弹跳过 Init.init，导致 csp_Config 配置中心等 jar 爬虫拿到 null Context 返回空/NPE）；新增 echo--csp-kind / echo--jar-init-context 诊断日志。"
+  "versionCode": 56,
+  "versionName": "1.4.14",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.14-56/AVBox_1.4.14_fongmi_idj1_arm64-v8a.apk",
+  "size": 55213243,
+  "sha256": "deca7ab842ebf3dc6a2a7912082a22d94c1ce4da21aabe6f85fdc45e4840e125",
+  "notes": "1.4.14：同一源的 spider 调用按 sourceKey 串行（首页并发拉多个分类会把 csp_Config 这类非线程安全爬虫调坏，之后连 home 都返回空）；修正 csp-kind 日志前缀为 echo--jar-csp-kind（之前不在日志白名单看不到）；补 echo--jar-spider / echo--jar-empty / echo--jar-throw / echo--jar-init-shape 诊断日志。"
 }
