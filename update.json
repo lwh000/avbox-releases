@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "1.4.23",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.23-65/AVBox_1.4.23_fongmi_idj1_arm64-v8a.apk",
-  "size": 55372615,
-  "sha256": "19e18a4ba04b522f1eaf6117d8c7658c6d74a4b6cb69dd2a005ee38272d0a410",
-  "notes": "1.4.23：① 小说阅读改水平翻页：HorizontalPager 左右滑动（纯平移动画）+ 左右 32% 点按翻页；页尾/章首衔接上下章；底部「x / y 页 + 第 a / b 章」；按页保存进度，从书架/继续阅读回到上次那页；字号/行距/主题改变重新分页。② 「漫画 / 小说」tab 重做书城：已装插件 chips 切换、圆角搜索框（搜索/清除）、分类 chips、3 列封面网格（封面走 Idj1Cover：带浏览器 UA + 插件 coverHeaders，如 mangadex；remarks 角标）、上拉/按钮加载更多、骨架屏/空态/错误重试；书架 3 列带封面（右上 x 移出、读到：章节）；封面修复：解析 coverHeaders 并随书架持久化、协议相对 // 封面补 https:。③ 登录页：WebChromeClient 接 onJsAlert/onJsConfirm/onJsPrompt（WebView 默认不弹 JS 弹窗，登录失败提示看不到）；shouldInterceptRequest 记录 /api/ 请求；onPageFinished 加 DOM 探针 console 日志 avbox-probe（root/app/lg/age/text）；「完成」里 localStorage 深度扫 JWT 写入插件 token 设置。④ 帧率可调：「我的 → 偏好设置 → 屏幕刷新率」跟随系统/60/90/120Hz，BaseActivity.onResume 用 preferredDisplayModeId + decorView.setRequestedFrameRate 应用，日志 echo-boot display-fps。⑤ 日志页打开/刷新时先打一条 echo-storage-state（tag=log-viewer），读取上限提到 4000 行/2MB，解决启动那条 echo-storage-state 被挤出尾部看不到的问题。"
+  "versionCode": 66,
+  "versionName": "1.4.24",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.24-66/AVBox_1.4.24_fongmi_idj1_arm64-v8a.apk",
+  "size": 55375375,
+  "sha256": "bd1d25e2bcf738ebcbee4e16da074332ed599f0c5005b70e8e058866b0231d52",
+  "notes": "1.4.24：① 短剧插件列表新增「需登录」分类（manifest.permissions.login=true 的插件，如漫画乌托邦）；filter chip 带数量。② 登录页：DOM 探针扩展 iw/ih/sw/sh/dpr/scale/row(按钮矩形) 用来确认是否被按桌面宽度排版；若 innerWidth>560（WebView 按 980px 桌面排版）自动关 useWideViewPort/loadWithOverviewMode 重载一次切手机排版；已有 JS alert/confirm/prompt 原生弹窗与 /api 请求日志保留。③ 说明：echo-storage-state 显示 AVBox 已有所有文件访问权限、/sdcard/TVBox 下 10 个 token 文件可读；wex 配置中心（csp_PanConfigGuard，加密 wexshinidie.guard 壳）未读取这些文件，后续需逆向壳或用 FongMi 侧日志对比。"
 }
