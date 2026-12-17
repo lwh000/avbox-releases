@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "1.4.19",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.19-61/AVBox_1.4.19_fongmi_idj1_arm64-v8a.apk",
-  "size": 55220775,
-  "sha256": "e0f90b3bfe5eb9df5b429bf4959563847fd151644bcd1cd0a1fec3ab24002e37",
-  "notes": "1.4.19：修配置中心读不到 TVBox 文件夹里的配置。解包 spider.jar 确认 csp_Config 的 cookie/token （quark_cookie.txt、uc_cookie.txt、uc_token.txt、uc_machine_code.txt、bili_cookie.txt、cloud189.txt、cloud123.txt、baidu.txt、xunlei.txt、guangya.txt、189_cookie.txt、.aliyun 等）由爬虫直接读写 /sdcard/TVBox/（k.b()），综合配置在 App 私有 files/Pizazz/config.json（k.d()）。Android 11+ 没有「所有文件访问」(MANAGE_EXTERNAL_STORAGE) 时读 /sdcard/TVBox 非媒体文件全被 catch 吞成空 → 配置中心全部显示未登录；旧版 MainActivity 只在 Android 10 以下申请存储权限。本版：启动时未授权就申请所有文件访问权限（Android 11+ 跳系统「所有文件访问权限」页）；爬虫调 Init.checkPermission() 申请 legacy 存储权限时（SpiderStorageNotice）改申请所有文件访问权限，授权回来提示重进配置中心。"
+  "versionCode": 62,
+  "versionName": "1.4.20",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.20-62/AVBox_1.4.20_fongmi_idj1_arm64-v8a.apk",
+  "size": 55221495,
+  "sha256": "e20524bb7a4b3e984732468bc2ed8b2e775098b6569f9f8e284c19ea3b549a22",
+  "notes": "1.4.20：修 guard 壳 spider.jar 爬虫（如 https://9280.kstore.vip/aiwex.json 的 97 个 *Guard 站点）用不了。该类 spider.jar 只有 ~40KB stub dex + assets/wexguard_v7/v8.so + assets/wexshinidie.guard，真爬虫类在 DexNative.getLoader() 解出来的 dex 里；Init 持有 DexClassLoader 字段，必须调它自己的 Init.init(Context) 建 loader（FongMi JarLoader.initDex 对每个 jar 直接调）。AVBox 之前为避免 FongMi 标准 jar 的「加载失败」toast 去掉了 Init.init、只绑 context 字段 → Init.loader() 为 null → Init.getSpider() 返回 null → BaseSpiderGuard 代理为 null，一调就 NPE → 所有 *Guard 站点加载失败。本版 injectInitContext 识别 Init 带 DexClassLoader 字段/loader() 方法的 guard jar 并调 Init.init(app)，日志 echo--jar-guard-init: key=… ok/err=…；其它 FongMi 标准 jar 不受影响。"
 }
