@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "1.4.11",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.11-53/AVBox_1.4.11_fongmi_idj1_arm64-v8a.apk",
-  "size": 55206771,
-  "sha256": "70aed0842b035fa6e71adf72fd83e98d18ea267b5b847c63069479bc494aafab",
-  "notes": "1.4.11：自动换源切到候选源、详情落地后主动重新起播（原来换源成功但播放器停在「正在获取播放信息」不动）；候选线路耗尽后的失败判定改为 5s 静默窗口，不再提前收尾丢掉晚到的搜索结果。"
+  "versionCode": 54,
+  "versionName": "1.4.12",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.12-54/AVBox_1.4.12_fongmi_idj1_arm64-v8a.apk",
+  "size": 55206991,
+  "sha256": "6938b294fa57a626e387d6c35a3e19b726840ec85b0258617bf8ac5b24af3f2d",
+  "notes": "1.4.12：搜索源(indexs=1)/无详情 id 的搜索结果点击改为按片名搜索（不再进空详情「暂无片源」）；详情为空时自动按片名换源搜索其它源；getList 日志补源 type/api 便于定位配置中心类源返回空。"
 }
