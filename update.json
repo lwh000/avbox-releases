@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.4.15",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.15-57/AVBox_1.4.15_fongmi_idj1_arm64-v8a.apk",
-  "size": 55214483,
-  "sha256": "18b3b151a3c35183d8c2cf661ee3b89cff3bacb25f960d94638783344efc2c89",
-  "notes": "1.4.15：配置中心变 SpiderNull（首页加载失败）的修复与诊断——配置刷新回滚后补重新加载 jar；getCSP 碰到 SpiderNull 兜底重载主 jar（15s 节流）；jar 加载/下载失败日志改成白名单前缀（echo--jar-request-failed / loader-false / retry / download-ok 等）；补 echo--jar-not-loaded / stale-gen / reload-after-null / reload-ok|fail 日志。"
+  "versionCode": 58,
+  "versionName": "1.4.16",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.16-58/AVBox_1.4.16_fongmi_idj1_arm64-v8a.apk",
+  "size": 55215971,
+  "sha256": "5f72844910d871d1177b61b6c86c20d086b1f86ad802620b3397808d6638a836",
+  "notes": "1.4.16：根因是 BootGuard 15:32 因一次启动崩溃把订阅 spider.jar 自动停用（disable looping jar），之后每次启动都 skip disabled jar → jar loaders 为空 → 配置中心等 jar 爬虫全是 SpiderNull。本版：装新版本自动清旧停用记录；getCSP 碰到 SpiderNull 且 jar 被停用时先按路径重新启用再重载（echo--jar-reenable）。"
 }
