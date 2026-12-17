@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "1.4.29",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.29-71/AiLaYingShi_1.4.29_fongmi_idj1_arm64-v8a.apk",
-  "size": 56158254,
-  "sha256": "c0bd94f85eee00c22dcfada938fd191597d70366cb4c44b95db0870a53a17c59",
-  "notes": "1.4.29：插件管理页按 i短剧 风格重做——已启用/可更新/订阅源统计卡、频道工作台与订阅分段、搜索与筛选（全部/已启用/需登录/18+）、分类折叠与全停/全开、批量模式（启用/停用/导出/删除）、深色界面。新增插件导出：单插件导出 .idjplugin，批量导出 zip（可整包回导）。"
+  "versionCode": 72,
+  "versionName": "1.4.30",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.30-72/AiLaYingShi_1.4.30_fongmi_idj1_arm64-v8a.apk",
+  "size": 56133516,
+  "sha256": "e9ec58ac40709f322e3cf99b69eefb1ef61645d914093cdb454289dba0902cc5",
+  "notes": "1.4.30：① 字幕翻译：播放器字幕面板新增「字幕翻译 / 简繁转换」，支持翻译为 简中/繁中/英文/日文/韩文（译文显示在原文下方，联网翻译、自动缓存、整份字幕后台预翻译；外挂字幕与内置字幕都生效）；② 简繁转换：字幕可选 原文/简体/繁体；小说阅读器设置新增「简繁转换」（正文、章节标题、目录、书签同步转换）。"
 }
