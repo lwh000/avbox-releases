@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "1.4.20",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.20-62/AVBox_1.4.20_fongmi_idj1_arm64-v8a.apk",
-  "size": 55221495,
-  "sha256": "e20524bb7a4b3e984732468bc2ed8b2e775098b6569f9f8e284c19ea3b549a22",
-  "notes": "1.4.20：修 guard 壳 spider.jar 爬虫（如 https://9280.kstore.vip/aiwex.json 的 97 个 *Guard 站点）用不了。该类 spider.jar 只有 ~40KB stub dex + assets/wexguard_v7/v8.so + assets/wexshinidie.guard，真爬虫类在 DexNative.getLoader() 解出来的 dex 里；Init 持有 DexClassLoader 字段，必须调它自己的 Init.init(Context) 建 loader（FongMi JarLoader.initDex 对每个 jar 直接调）。AVBox 之前为避免 FongMi 标准 jar 的「加载失败」toast 去掉了 Init.init、只绑 context 字段 → Init.loader() 为 null → Init.getSpider() 返回 null → BaseSpiderGuard 代理为 null，一调就 NPE → 所有 *Guard 站点加载失败。本版 injectInitContext 识别 Init 带 DexClassLoader 字段/loader() 方法的 guard jar 并调 Init.init(app)，日志 echo--jar-guard-init: key=… ok/err=…；其它 FongMi 标准 jar 不受影响。"
+  "versionCode": 63,
+  "versionName": "1.4.21",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.21-63/AVBox_1.4.21_fongmi_idj1_arm64-v8a.apk",
+  "size": 55303539,
+  "sha256": "3ffbb9be75f5cb62441f64edea48fa3c6a8c28fb124ec24d662df785d5661132",
+  "notes": "1.4.21：① 首页源持久化：修 refreshIdj1Sources 在启动/切配置、源列表被清空后只剩插件源时，直接回退第一个可见源并把 HOME_API 写成第一个插件源的 bug（现在先按 KV HOME_API 恢复；配置还没解析时不再落盘回退）。② 小说/漫画 tab：修复深色下文字全黑（阅读/详情页缺 Surface → LocalContentColor 默认黑），整体套 Surface + 显式 onSurface 配色；小说阅读器加：字号/行距/5 种阅读主题（跟随/浅色/羊皮纸/护眼绿/深色）、目录+书签弹窗、进度自动保存与继续阅读、章末进度、错误重试、常亮；漫画阅读器加：目录弹窗、上一章/下一章、页码进度、图片适配（宽度铺满/适应屏幕/原图）、进度自动保存与继续阅读、错误重试、常亮；书架列表显示读到第几章、记住上次子 tab；短剧插件/音乐页也补 Surface。③ 存储权限自检：PermissionHelper.logStorageState 输出 echo-storage-state（sdk/granted/manager/tvboxDir/files/sampleReadable/names），requestStorage 加异常兜底与 request-result 日志（排查 aiwex 配置中心读不到 /sdcard/TVBox token）。"
 }
