@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "1.4.32",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.32-74/AiLaYingShi_1.4.32_fongmi_idj1_arm64-v8a.apk",
-  "size": 55647547,
-  "sha256": "d010479d3fbf59474425f27a71936d7943f630dd1381944100117d3f6a32e47b",
-  "notes": "1.4.32：修复点「我的 → 翻译服务-字幕」闪退（SubtitleTranslateActivity 未在 AndroidManifest 注册导致 ActivityNotFoundException）。"
+  "versionCode": 75,
+  "versionName": "1.4.33",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.33-75/AiLaYingShi_1.4.33_fongmi_idj1_arm64-v8a.apk",
+  "size": 56301065,
+  "sha256": "225c8a8040bc18954a0244f1f28dc12a75252183f78e7ac73cb114cd4c8bbbda",
+  "notes": "1.4.33：同步忘川播放器 5 项能力（播放错误提示细化、画中画 PiP、ClearKey DRM、花式/渐变弹幕与进度条弹幕热力图、影视下载离线缓存）；修复插件首页各分类显示「暂无内容」但点「全部」有内容的问题（首屏仅加载前 4 个分区、其余按滚动懒加载，插件调用节流，分类请求补 filters 字段，插件空结果自动延迟重试一次）。"
 }
