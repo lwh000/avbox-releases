@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "1.5.2",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.2-78/AiLaYingShi_1.5.2_fongmi_idj1_arm64-v8a.apk",
-  "size": 28660019,
-  "sha256": "1ac178b900c53a0f17017ce1b5b54ce6c3d5a15e2e87071acdccf9c90e783b94",
-  "notes": "1.5.2：弹幕兼容性修复——自定义弹幕 API 搜索结果的相对链接自动补全；弹幕地址返回 JSON 评论时支持更多结构（数组 / data / danmaku / list / {time,text,mode,color} 字段 / 嵌套 data.comments）；播放器加载到 JSON 弹幕时自动转 XML。"
+  "versionCode": 79,
+  "versionName": "1.5.3",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.3-79/AiLaYingShi_1.5.3_fongmi_idj1_arm64-v8a.apk",
+  "size": 28695339,
+  "sha256": "187aa926f5868d0aeef7fd37bd67f0e89c61f4239d39b8459b90bf2d7ec2c2a6",
+  "notes": "1.5.3：修复 Release 包日志不显示（恢复 AppLog 与 preload_debug.log 写入）；修复弹幕搜索误报「coroutine canceled / danmaku search superseded」（取消异常不再当错误提示，重复搜索取消旧任务）；自定义弹幕接口（/danmaku/）结果加载支持 60 秒超时、format=xml/json/无参数三种 URL 自动切换、失败重试、Cloudflare 503 错误页不再误当弹幕解析；画中画改为仅在验证过可用后自动进入，系统拒绝时自动禁用并隐藏按钮，不再反复弹「应用不支持该功能」。"
 }
