@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "1.4.33",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.4.33-75/AiLaYingShi_1.4.33_fongmi_idj1_arm64-v8a.apk",
-  "size": 56301065,
-  "sha256": "225c8a8040bc18954a0244f1f28dc12a75252183f78e7ac73cb114cd4c8bbbda",
-  "notes": "1.4.33：同步忘川播放器 5 项能力（播放错误提示细化、画中画 PiP、ClearKey DRM、花式/渐变弹幕与进度条弹幕热力图、影视下载离线缓存）；修复插件首页各分类显示「暂无内容」但点「全部」有内容的问题（首屏仅加载前 4 个分区、其余按滚动懒加载，插件调用节流，分类请求补 filters 字段，插件空结果自动延迟重试一次）。"
+  "versionCode": 76,
+  "versionName": "1.5.0",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.0-76/AiLaYingShi_1.5.0_fongmi_idj1_arm64-v8a.apk",
+  "size": 55841351,
+  "sha256": "e3091970a76d85a9ae2055614dbc55d04c9fa7e1b0ecc64fa51a2e986a279728",
+  "notes": "1.5.0：影视下载引擎升级——HTTP 4 连接 Range 分段并发、HLS 4 并发分段下载、分片大小预探测修复总大小显示「?」、单任务速度显示、分片失败自动重试、fMP4 HLS 正确扩展名；设置→偏好新增「自定义底栏」（首页/书库/记录/追更/我的/直播 可隐藏，至少保留一个）与「自动检查更新」（启动每天一次，支持强制更新与下载失败重试）；插件管理新增「粘贴插件包导入」。"
 }
