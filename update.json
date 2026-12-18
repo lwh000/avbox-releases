@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "1.5.5",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.5-81/AiLaYingShi_1.5.5_fongmi_idj1_arm64-v8a.apk",
-  "size": 28701767,
-  "sha256": "7d3c61a5d264d84496e0be9f5a3f33a8bc4a8e22617e1af823fc94236ae5614f",
-  "notes": "1.5.5：修复打开详情页时自动全源搜索抢占同一 Python 源导致点击播放解析超时失败的问题（后台搜索排除当前源、开始播放即取消后台搜索、播放解析使用独立线程池）；Python/JS/插件源播放解析超时提升到 25 秒。"
+  "versionCode": 82,
+  "versionName": "1.5.6",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.6-82/AiLaYingShi_1.5.6_fongmi_idj1_arm64-v8a.apk",
+  "size": 28704543,
+  "sha256": "9617713e15e186a5fed617ff230411b5995ca1fab7f4eb4e827b770c8487a8f8",
+  "notes": "1.5.6：Python 源的 self.net.req/json 改为走与普通爬虫/FongMi 一致的 OkHttp 桥接（DoH/代理/hosts 生效），不再用 Python requests 直连导致站点被墙/超时；失败时自动回退 requests。getPlay 日志加入文件日志白名单便于排查。"
 }
