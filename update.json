@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "1.5.1",
-  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.1-77/AiLaYingShi_1.5.1_fongmi_idj1_arm64-v8a.apk",
-  "size": 28658403,
-  "sha256": "cd7e69e9ecfc9dc621678d6f4aeab45d3bb9646a0fe10c76b1d26a540e65614c",
-  "notes": "1.5.1：修复自定义弹幕 API 搜索选中后弹幕不出（JSON 评论自动转 XML）；卓易通等不支持 PiP 的系统隐藏画中画按钮并提示；修复 HLS 下载变慢（总大小探测改为抽样 8 片）；弹幕设置页全面重做（可滚动分组卡片、实时预览、一分三步进器、全部特效项可见）；新增批量检测源（配置管理右上角 ✓，并发检测订阅接口与站点、失败原因细分、通知栏进度、一键删除本地异常 .py 源）；切换 Release 构建（R8+资源裁剪，28.6MB，与 debug 同签名可直接覆盖安装）。"
+  "versionCode": 78,
+  "versionName": "1.5.2",
+  "url": "https://github.com/lwh000/avbox-releases/releases/download/v1.5.2-78/AiLaYingShi_1.5.2_fongmi_idj1_arm64-v8a.apk",
+  "size": 28660019,
+  "sha256": "1ac178b900c53a0f17017ce1b5b54ce6c3d5a15e2e87071acdccf9c90e783b94",
+  "notes": "1.5.2：弹幕兼容性修复——自定义弹幕 API 搜索结果的相对链接自动补全；弹幕地址返回 JSON 评论时支持更多结构（数组 / data / danmaku / list / {time,text,mode,color} 字段 / 嵌套 data.comments）；播放器加载到 JSON 弹幕时自动转 XML。"
 }
